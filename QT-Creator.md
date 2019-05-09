@@ -26,7 +26,7 @@ et on Lance installation:
 
 ![](https://github.com/dummymeuporg/dummyeditor/blob/master/docs/Photo/7%20lancer%20l'instalation.png)
 
-Well played 👍 vous avez installer QT Creator
+Well played 👍 vous avez installer QT Creator 🥇 
 
  
 
