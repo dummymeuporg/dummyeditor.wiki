@@ -1,16 +1,18 @@
-# QT Creator
+# Qt Creator
 
-##  Installation pour Windows
+Qt Creator est un **IDE** (**I**ntegrated **D**evelopment **E**nvironment) spécialement conçu pour développer des applications à l’aide du framework Qt.
 
-Télécharger la version open source de QT creator [ici](https://www.qt.io/download).
+## Installation pour Windows
 
-Lancer l’installation pour avoir cette première fenêtre. ![](https://github.com/dummymeuporg/dummyeditor/blob/master/docs/Photo/First%20window.png)
+Téléchargez la version open source de Qt creator [ici](https://www.qt.io/download).
 
-Après avoir cliquer sur Next, il faut se connecter avec son compte QT, sinon il faut creer son compte QT comme l'image suivante montre:
+Lancez l’installation pour avoir cette première fenêtre. ![](https://github.com/dummymeuporg/dummyeditor/blob/master/docs/Photo/First%20window.png)
+
+Après avoir cliqué sur Next, il faut se connecter avec son compte Qt, sinon il faut créer son compte QT comme indiqué sur l’image suivante :
 
 ![](https://github.com/dummymeuporg/dummyeditor/blob/master/docs/Photo/2%20-QT%20login%20Identification.png)
 
-Etant connecter à son compte QT, vous devez choisir le dossier d’installation. Cliquer parcourir si vous voulez changer le dossier d'installation par défaut. 
+Étant connecté à son compte Qt, vous devez choisir le dossier d’installation. Cliquez sur « parcourir » si vous voulez changer le dossier d'installation par défaut. 
 
 ![](https://github.com/dummymeuporg/dummyeditor/blob/master/docs/Photo/3%20-QT%20Directory.png)
 
